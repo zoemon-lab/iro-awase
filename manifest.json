@@ -1,0 +1,27 @@
+{
+  "name": "イロアワセ｜色と配色の学習",
+  "short_name": "イロアワセ",
+  "description": "12色相環（タップで補色・類似色・三角配色・分裂補色を表示）、トーン表（明度と彩度の地図）、色の混ぜ方（光の三原色＝加法混色／色料の三原色＝減法混色）をスライダーで体験。配色づくりは2〜5色を選んで、色相の関係（同系・類似・補色など）と、文",
+  "id": "/iro-awase/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
